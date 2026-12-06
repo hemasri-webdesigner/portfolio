@@ -121,6 +121,7 @@
       [data-menu-btn] { display:flex !important; }
       [data-hero-chips] { display:grid !important; grid-template-columns:1fr 1fr !important; gap:0.6rem !important; }
       [data-hero-chips] > span { justify-content:center !important; }
+      [data-hero-chips] > span:last-child:nth-child(odd) { grid-column:1 / -1; }
     }
     @media (max-width: 420px) {
       [data-float-card] [data-float-sm] { display:none !important; }
@@ -186,7 +187,7 @@
         Whether you need something built from the ground up or want to improve what you already have, I'll help you create systems that save time, simplify your workflow, and support your business as it grows.
       </p>
       <div data-hero-chips style="margin-top:2rem; display:flex; flex-wrap:wrap; justify-content:center; gap:0.7rem;">
-        <sc-for list="{{ heroChecks }}" as="c" hint-placeholder-count="4">
+        <sc-for list="{{ heroChecks }}" as="c" hint-placeholder-count="3">
           <span style="display:inline-flex; align-items:center; gap:0.5rem; font-size:var(--text-sm); color:var(--ink); padding:0.5rem 1rem; border:1px solid var(--line); border-radius:999px; background:rgba(200,155,92,0.04);"><span style="color:var(--brass-bright);">✦</span>{{ c }}</span>
         </sc-for>
       </div>
@@ -572,7 +573,6 @@ class Component extends DCLogic {
     const faqData = [
       { q: "What services do you offer?", a: "I help businesses with funnels, websites, GoHighLevel setup, CRM & pipelines, automations, AI voice agents, membership portals, SaaS mode, and custom integrations." },
       { q: "Do you only work with GoHighLevel?", a: "No. While GoHighLevel is one of my main platforms, I also work with ClickFunnels, WordPress, and other tools depending on your project requirements." },
-      { q: "Can you work as a white-label partner?", a: "Yes. I work behind the scenes for agencies, delivering projects under their brand with clear communication and reliable execution." },
       { q: "Can you improve my existing website or funnel?", a: "Absolutely. Whether you need a redesign, better performance, new automations, or additional features, I can improve your existing setup instead of rebuilding everything from scratch." },
       { q: "How long does a project take?", a: "Project timelines depend on the scope of work. Smaller tasks can take a few days, while larger projects may take one to several weeks. You'll receive a clear timeline before work begins." },
       { q: "Do you provide support after the project is completed?", a: "Yes. I can help with updates, improvements, troubleshooting, and ongoing support whenever you need it." },
@@ -594,7 +594,7 @@ class Component extends DCLogic {
         { label: "Work", href: "#work" },
         { label: "Contact", href: "#contact" },
       ],
-      heroChecks: ["Funnels & Websites", "GoHighLevel Systems", "AI & Automations", "White-Label Support"],
+      heroChecks: ["Funnels & Websites", "GoHighLevel Systems", "AI & Automations"],
       showcaseStrip: (() => {
         const imgs = [
           "uploads/Light.png", "uploads/Frame 770700.png", "uploads/Frame 17 (8).png",
@@ -637,16 +637,15 @@ class Component extends DCLogic {
         "Clear communication and reliable delivery",
       ],
       services: [
-        { num: "01", title: "Funnels & Websites", desc: "Funnels and sites built around your audience and offer, never generic templates.", bullets: ["Sales, VSL, webinar & lead-gen funnels", "Complete builds in GoHighLevel or ClickFunnels", "Fast, mobile-friendly, conversion-focused UX"] },
-        { num: "02", title: "White-Label Fulfillment", desc: "Extra production capacity delivered under your agency's brand.", bullets: ["100% white-label delivery", "Feels like part of your team", "Clear, organized project management"] },
-        { num: "03", title: "CRM & Pipeline Setup", desc: "Your CRM should manage leads, not create more work.", bullets: ["CRM customized to your business", "Pipelines built around your workflow", "Automated reminders, tasks & follow-ups"] },
-        { num: "04", title: "Automation & Workflows", desc: "Automations that save time and help your team respond faster.", bullets: ["Lead nurturing & follow-up workflows", "Appointment & missed-call text automations", "WhatsApp, SMS, email & multi-channel"] },
-        { num: "05", title: "Calendars & Appointments", desc: "Booking systems that make scheduling easy for everyone.", bullets: ["Calendars per service & team member", "Automated confirmations & reminders", "Workflows that cut missed appointments"] },
-        { num: "06", title: "AI-Powered Agents", desc: "Stay connected with leads even when your team is offline.", bullets: ["AI voice agents for inbound & outbound", "Automated qualification & booking", "Connected to your CRM & workflows"] },
-        { num: "07", title: "Membership & Course Portals", desc: "Branded member areas for courses and coaching.", bullets: ["Fully branded membership portals", "Drip content & structured learning paths", "Payments, access control & management"] },
-        { num: "08", title: "Native & Custom Integrations", desc: "Connect the tools your business relies on so data flows automatically.", bullets: ["Zapier, Make, n8n & webhooks", "Custom workflows for your needs", "Payments, email, SMS & third-party tools"] },
-        { num: "09", title: "SaaS Mode & Scaling Setup", desc: "Configure GoHighLevel SaaS features to sell your own branded platform.", bullets: ["SaaS mode with pricing & rebilling", "Snapshots & automated onboarding", "Agency systems & fulfillment workflows"] },
-        { num: "10", title: "Full GHL Account Setup", desc: "The technical foundation of your GoHighLevel account, done right.", bullets: ["Sub-accounts, domains & DNS", "Email, phone & call-tracking setup", "Permissions & system configuration"] },
+        { num: "01", title: "Funnels & Websites", desc: "Funnels and sites built around your audience and offer, never generic templates.", bullets: ["Sales, VSL & webinar funnels", "Complete builds in GoHighLevel or ClickFunnels", "Fast, mobile-friendly, conversion-focused UX"] },
+        { num: "02", title: "CRM & Pipeline Setup", desc: "Your CRM should manage leads, not create more work.", bullets: ["CRM customized to your business", "Pipelines built around your workflow", "Automated reminders, tasks & follow-ups"] },
+        { num: "03", title: "Automation & Workflows", desc: "Automations that save time and help your team respond faster.", bullets: ["Lead nurturing & follow-up workflows", "Appointment & missed-call text automations", "WhatsApp, SMS, email & multi-channel"] },
+        { num: "04", title: "Calendars & Appointments", desc: "Booking systems that make scheduling easy for everyone.", bullets: ["Calendars per service & team member", "Automated confirmations & reminders", "Workflows that cut missed appointments"] },
+        { num: "05", title: "AI-Powered Agents", desc: "Stay connected with leads even when your team is offline.", bullets: ["AI voice agents for inbound & outbound", "Automated qualification & booking", "Connected to your CRM & workflows"] },
+        { num: "06", title: "Membership & Course Portals", desc: "Branded member areas for courses and coaching.", bullets: ["Fully branded membership portals", "Drip content & structured learning paths", "Payments, access control & management"] },
+        { num: "07", title: "Native & Custom Integrations", desc: "Connect the tools your business relies on so data flows automatically.", bullets: ["Zapier, Make, n8n & webhooks", "Custom workflows for your needs", "Payments, email, SMS & third-party tools"] },
+        { num: "08", title: "SaaS Mode & Scaling Setup", desc: "Configure GoHighLevel SaaS features to sell your own branded platform.", bullets: ["SaaS mode with pricing & rebilling", "Snapshots & automated onboarding", "Agency systems & workflows"] },
+        { num: "09", title: "Full GHL Account Setup", desc: "The technical foundation of your GoHighLevel account, done right.", bullets: ["Email, phone & call-tracking setup", "Permissions & system configuration"] },
       ],
       helps: [
         { step: "01", title: "Discovery Call", icon: icon(["M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"]), desc: "Every project starts with a conversation. I take the time to understand your business, goals, current setup, and the challenges you're trying to solve before recommending a solution." },
@@ -681,7 +680,7 @@ class Component extends DCLogic {
         { quote: "He rebuilt our whole funnel and calls doubled.", name: "Sadaqat", role: "CEO @ Webcollection", length: "1:24", slot: "vid-sadaqat", url: "https://youtu.be/a9U9qRq_l6A" },
         { quote: "Best GoHighLevel setup we've had, hands down.", name: "Ahmed", role: "Agency Owner", length: "2:05", slot: "vid-ahmed", url: "https://youtube.com/shorts/xYotBTFPhsI" },
         { quote: "Our automations finally just work. Huge time saver.", name: "Saleh", role: "SEO Consultant", length: "1:48", slot: "vid-saleh", url: "https://youtube.com/shorts/oeS-BwcpOqY" },
-        { quote: "White-label delivery that felt like part of my team.", name: "Marcus", role: "Founder @ Growthlab", length: "1:12", slot: "vid-marcus", url: "https://youtu.be/fn_BlBOtt5c" },
+        { quote: "The delivery felt like part of my team.", name: "Marcus", role: "Founder @ Growthlab", length: "1:12", slot: "vid-marcus", url: "https://youtu.be/fn_BlBOtt5c" },
         { quote: "The AI voice agent books calls while I sleep.", name: "Priya", role: "Coach", length: "2:31", slot: "vid-priya", url: "https://youtube.com/shorts/LaMPAsyZ9GE" },
         { quote: "Clear communication start to finish. Rare to find.", name: "Daniel", role: "SaaS Founder", length: "1:39", slot: "vid-daniel", url: "https://youtube.com/shorts/pxSDahF1Z7E" },
       ].map(v => {

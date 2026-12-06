@@ -835,7 +835,7 @@ function Work() {
       marginRight: '-6vw'
     }
   }, /*#__PURE__*/React.createElement(Marquee, {
-    items: ['High-converting landing pages', 'GHL & funnel builds', 'Premium business websites', 'Lead-gen focused design']
+    items: ['High-converting landing pages', 'GHL & funnel builds', 'Premium business websites']
   })));
 }
 window.Work = Work;
