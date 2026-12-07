@@ -1,0 +1,620 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free 2-minute video audit of your landing page | Hema Sri</title>
+<meta name="description" content="Send me your landing page and I'll record a free 2-minute video audit: your headline, first button, proof, look and tracking. Same attention as a paid project.">
+<meta name="theme-color" content="#FFFFFF">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@700;800&family=Caveat:wght@600;700&display=swap" rel="stylesheet">
+<style>
+/* =========================================================
+   FunnelsDesign · Free Video Audit
+   Brand: Hema Sri portfolio design system (ink #0C0C10, brass ramp,
+   pill buttons, hairline eyebrow pills, dark + brass panels).
+   Fonts: Inter (body), Plus Jakarta Sans 800 (headings).
+   Caveat is used ONLY for the handwritten audit notes on the sample screenshot.
+   ========================================================= */
+:root{
+  --bg:#FFFFFF;
+  --bg-alt:#F6F6F8;
+  --card:#FFFFFF;
+  --ink:#0C0C10;
+  --ink-2:#3A3842;
+  --muted:#5C5866;
+  --line:rgba(12,12,16,.10);
+  --line-2:rgba(12,12,16,.16);
+  --brass:#C89B5C;
+  --brass-bright:#E3B878;
+  --brass-deep:#9A7438;
+  --brass-text:#8A6430;
+  --brass-wash:rgba(200,155,92,.16);
+  --brass-wash-strong:rgba(200,155,92,.28);
+  --bone:#F3EFE8;
+  --dim:#A8A3B0;
+  --on-accent:#16130C;
+  --cta-grad:linear-gradient(135deg,var(--brass-bright),var(--brass));
+  --cta-glow:0 12px 30px -10px rgba(227,184,120,.55);
+  --ok:#2F7D4E;
+  --err:#C23B2B;
+  --display:'Plus Jakarta Sans',Inter,system-ui,-apple-system,'Segoe UI',sans-serif;
+  --sans:Inter,system-ui,-apple-system,'Segoe UI',sans-serif;
+  --hand:'Caveat','Segoe Print','Bradley Hand',cursive;
+  --r:18px;
+  --pill:999px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:17px;line-height:1.6;overflow-x:hidden;padding-bottom:88px}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{text-wrap:balance;margin:0;font-family:var(--display);font-weight:800;font-style:normal;letter-spacing:-.03em;line-height:1.1}
+p{margin:0}
+.wrap{width:100%;max-width:1160px;margin:0 auto;padding:0 20px}
+section{scroll-margin-top:72px}
+.hl{color:var(--brass-text);padding-bottom:.1em;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='44' height='9' viewBox='0 0 44 9'%3E%3Cpath d='M0 5 Q5.5 0.5 11 5 T22 5 T33 5 T44 5' fill='none' stroke='%23C89B5C' stroke-width='2.6' stroke-linecap='round'/%3E%3C/svg%3E") repeat-x 0 100%/44px 9px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:.72rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--brass-text);padding:.45rem 1rem .45rem .8rem;border:1px solid var(--line);border-radius:var(--pill);background:rgba(255,255,255,.7)}
+.eyebrow::before{content:"";width:6px;height:6px;background:var(--brass);border-radius:50%;flex:none}
+.sec{padding:60px 0}
+.sec h2{font-size:clamp(1.9rem,6.8vw,3rem);max-width:22ch;margin-top:16px}
+.sec .lead{color:var(--ink-2);margin-top:14px;max-width:58ch}
+.ico{width:1em;height:1em;flex:none}
+
+/* ---------- Buttons (portfolio Button.jsx: pill, brass gradient, dark ink text) ---------- */
+@keyframes btnSheen{0%{transform:translateX(-120%) skewX(-18deg)}60%,100%{transform:translateX(320%) skewX(-18deg)}}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;font:inherit;font-weight:700;text-decoration:none;cursor:pointer;border:1px solid transparent;border-radius:var(--pill);padding:16px 28px;line-height:1.15;letter-spacing:.01em;transition:transform .25s cubic-bezier(.22,1,.36,1),box-shadow .25s cubic-bezier(.22,1,.36,1),border-color .25s,color .25s,background .25s}
+.btn-primary{position:relative;overflow:hidden;background:var(--cta-grad);color:var(--on-accent);font-size:1.05rem;white-space:nowrap}
+.btn-primary::after{content:"";position:absolute;inset:0;background:linear-gradient(105deg,transparent 40%,rgba(255,255,255,.38) 50%,transparent 60%);transform:translateX(-120%) skewX(-18deg);pointer-events:none}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:var(--cta-glow)}
+.btn-primary:hover::after{animation:btnSheen .85s ease}
+.btn-primary:active{transform:translateY(0);box-shadow:none}
+.btn-primary .arr{transition:transform .2s;color:var(--on-accent)}
+.btn-primary:hover .arr{transform:translateX(4px)}
+.btn-ghost{background:transparent;color:var(--ink);border-color:var(--line-2);font-size:1rem}
+.btn-ghost:hover{border-color:var(--brass);color:var(--brass-text);background:var(--brass-wash)}
+.btn-block{width:100%}
+.btn:focus-visible,.field input:focus-visible,.field textarea:focus-visible,summary:focus-visible,a:focus-visible{outline:3px solid var(--brass);outline-offset:3px}
+
+/* ---------- Header ---------- */
+.top{position:sticky;top:0;z-index:40;background:rgba(255,255,255,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;height:62px}
+.brand{display:flex;align-items:baseline;gap:10px;text-decoration:none}
+.brand b{font-family:var(--display);font-weight:800;font-size:1.35rem;letter-spacing:-.02em}
+.brand span{font-size:.66rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);border-left:1px solid var(--line-2);padding-left:10px}
+.top .btn{padding:.6rem 1.2rem;font-size:.8rem;display:none}
+
+/* ---------- Hero (editorial) ---------- */
+.hero{position:relative;padding:30px 0 56px;overflow:hidden;background:radial-gradient(70% 55% at 85% 0%,rgba(200,155,92,.15),transparent 68%),var(--bg)}
+.hero h1{font-size:clamp(2.15rem,8.4vw,4.35rem);line-height:1.04;letter-spacing:-.035em;margin-top:16px;max-width:17ch}
+.hero-grid{display:grid;gap:26px;margin-top:22px;grid-template-areas:"sub" "fig" "form"}
+.sub-block{grid-area:sub}
+.sub-block .sub{font-size:1.06rem;color:var(--ink-2);max-width:54ch}
+.sub-block .free{margin-top:12px;font-weight:700;color:var(--ink)}
+.hero-cta{margin-top:20px}
+.hero-cta .btn{width:100%}
+.meta{margin-top:18px;display:flex;align-items:baseline;gap:10px;font-size:.92rem;color:var(--ink-2)}
+.meta b{font-family:var(--display);font-weight:800;font-size:1.6rem;letter-spacing:-.03em;color:var(--ink);line-height:1}
+.meta b i{font-style:normal;color:var(--brass-text)}
+.meta.d{display:none}
+
+/* Annotated sample ("how I mark up a page") */
+.sheet{grid-area:fig;position:relative;margin:0}
+.paper{position:relative;background:#fff;border:1px solid var(--line-2);border-radius:14px;padding:8px;box-shadow:0 30px 60px -30px rgba(12,12,16,.35),0 2px 6px rgba(12,12,16,.06)}
+.shot{position:relative;container-type:inline-size;border-radius:8px;overflow:hidden;aspect-ratio:1906/1612;background:#EEE9E1}
+.shot>img{width:100%;height:100%;object-fit:cover}
+.marks{position:absolute;inset:0;width:100%;height:100%;overflow:visible;pointer-events:none}
+.marks path{fill:none;stroke:var(--brass-deep);stroke-width:3.2;stroke-linecap:round;stroke-linejoin:round;vector-effect:non-scaling-stroke}
+.marks path.ar{stroke-width:2.6}
+.num{position:absolute;width:24px;height:24px;border-radius:50%;background:var(--ink);color:var(--brass-bright);font:800 .78rem/24px var(--display);text-align:center;transform:translate(-50%,-50%);box-shadow:0 0 0 2px #fff}
+.note{display:none;position:absolute;font-family:var(--hand);font-weight:700;font-size:clamp(1rem,3.2cqw,1.55rem);line-height:1.02;color:#4A300A;background:#FFF4D6;padding:.35em .6em .4em;border-radius:3px;box-shadow:0 8px 16px -8px rgba(12,12,16,.45),0 1px 0 rgba(12,12,16,.08);transform:rotate(var(--rot,-2deg));max-width:var(--w,40%)}
+.pinlist{list-style:none;margin:44px 0 0;padding:0;display:grid;gap:10px;font-family:var(--hand);font-weight:700;font-size:1.28rem;line-height:1.15;color:#4A300A}
+.pinlist li{display:flex;gap:12px;align-items:flex-start}
+.pinlist li::before{content:attr(data-n);flex:none;width:24px;height:24px;margin-top:2px;border-radius:50%;background:var(--ink);color:var(--brass-bright);font:800 .78rem/24px var(--display);text-align:center}
+.cap{margin-top:16px;font-size:.8rem;color:var(--muted);max-width:52ch}
+.bubble{position:absolute;right:-4px;bottom:-26px;width:76px;height:76px;border-radius:50%;border:3px solid var(--brass);background:#fff;box-shadow:0 12px 24px -8px rgba(12,12,16,.45);overflow:hidden;z-index:2}
+.bubble img{width:100%;height:100%;object-fit:cover}
+.rec{position:absolute;right:62px;bottom:-14px;z-index:3;background:var(--ink);color:var(--bone);font-size:.66rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:5px 10px;border-radius:var(--pill);display:flex;gap:6px;align-items:center}
+.rec i{width:7px;height:7px;border-radius:50%;background:#FF5C5C;animation:blink 1.6s infinite}
+@keyframes blink{50%{opacity:.25}}
+
+/* ---------- Form (dark ink panel, like her portfolio) ---------- */
+#audit-form{grid-area:form;position:relative;background:#0C0C10;color:var(--bone);border-radius:24px;padding:28px 20px 22px;box-shadow:0 34px 60px -28px rgba(12,12,16,.55);scroll-margin-top:84px;overflow:hidden;margin-top:14px}
+#audit-form::before{content:"";position:absolute;inset:0;background:radial-gradient(80% 60% at 100% 0%,rgba(200,155,92,.22),transparent 65%);pointer-events:none}
+#audit-form>*{position:relative}
+#audit-form .tag{position:absolute;top:-1px;left:20px;background:var(--cta-grad);color:var(--on-accent);font-size:.68rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;padding:6px 14px 7px;border-radius:0 0 12px 12px}
+#audit-form h2{font-size:1.65rem;margin-top:14px;color:var(--bone);letter-spacing:-.025em}
+#audit-form .fsub{font-size:.93rem;color:var(--dim);margin:6px 0 14px}
+.field{margin-bottom:10px}
+.field label{display:block;font-size:.82rem;font-weight:600;margin-bottom:6px;color:var(--bone)}
+.field label .opt{font-weight:500;color:var(--dim)}
+.field input,.field textarea{width:100%;font:inherit;font-size:1rem;color:var(--bone);background:#16161C;border:1px solid rgba(243,239,232,.16);border-radius:12px;padding:12px 14px;transition:border .15s,box-shadow .15s,background .15s}
+.field textarea{min-height:60px;resize:vertical}
+.field input::placeholder,.field textarea::placeholder{color:#7C7886}
+.field input:focus,.field textarea:focus{outline:none;border-color:var(--brass);background:#1B1B22;box-shadow:0 0 0 4px rgba(200,155,92,.18)}
+.field.bad input{border-color:#E08572}
+.row2{display:block}
+.err{display:none;color:#F0A08F;font-size:.78rem;font-weight:600;margin-top:5px}
+.field.bad .err{display:block}
+.micro{display:flex;gap:8px;align-items:flex-start;justify-content:center;font-size:.78rem;color:var(--dim);margin-top:12px;text-align:left}
+.micro .ico{color:var(--brass-bright);font-size:1rem;margin-top:1px}
+.thanks{display:none;text-align:center;padding:26px 0 6px}
+.thanks .ring{width:60px;height:60px;border-radius:50%;background:rgba(227,184,120,.14);color:var(--brass-bright);display:grid;place-items:center;margin:0 auto 14px;font-size:32px}
+.thanks h3{font-size:1.8rem;color:var(--bone)}
+.thanks p{color:var(--dim);margin-top:10px;font-size:.96rem}
+.thanks p strong{color:var(--bone)}
+.thanks .btn{margin-top:18px}
+.thanks .btn-ghost{color:var(--bone);border-color:rgba(243,239,232,.25)}
+.thanks .btn-ghost:hover{color:var(--brass-bright);border-color:var(--brass-bright);background:transparent}
+#audit-form.done form,#audit-form.done .fhead{display:none}
+#audit-form.done .thanks{display:block}
+
+/* ---------- What I check ---------- */
+.checks-wrap{display:grid;gap:30px}
+.items{display:grid;gap:12px}
+.item{display:flex;gap:16px;background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:18px;transition:transform .25s cubic-bezier(.22,1,.36,1),box-shadow .25s,border-color .25s}
+.item:hover{transform:translateY(-3px);box-shadow:0 18px 34px -22px rgba(12,12,16,.35);border-color:var(--brass)}
+.item .ic{width:58px;height:58px;flex:none;border-radius:16px;background:var(--bg-alt);border:1px solid var(--line);display:grid;place-items:center}
+.item .ic svg{width:40px;height:40px}
+.item h3{font-size:1.08rem;letter-spacing:-.02em;line-height:1.25}
+.item p{font-size:.95rem;color:var(--ink-2);margin-top:5px}
+.after{margin-top:22px;font-weight:600;max-width:46ch}
+
+/* ---------- Why free ---------- */
+.alt{background:var(--bg-alt);border-block:1px solid var(--line)}
+.free-grid{display:grid;gap:28px}
+.free-grid .big{font-size:1.08rem;color:var(--ink-2);max-width:52ch;margin-top:16px}
+.two{display:grid;gap:14px;align-content:start}
+.col{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:22px 20px}
+.col h3{font-size:1.15rem;display:flex;align-items:center;gap:10px}
+.col h3::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--brass)}
+.col.no h3::before{background:var(--ink)}
+.col ul{list-style:none;padding:0;margin:14px 0 0;display:grid;gap:11px}
+.col li{padding-left:18px;position:relative;color:var(--ink-2);font-size:.98rem}
+.col li::before{content:"";position:absolute;left:0;top:.7em;width:8px;height:2px;background:var(--brass);border-radius:2px}
+.col.no li::before{background:var(--ink)}
+
+/* ---------- Work ---------- */
+.work{display:grid;gap:18px;margin-top:30px}
+.proj{background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;transition:transform .25s cubic-bezier(.22,1,.36,1),box-shadow .25s}
+.proj:hover{transform:translateY(-4px);box-shadow:0 26px 44px -26px rgba(12,12,16,.4)}
+.proj .pic{aspect-ratio:16/11;background:var(--bg-alt);overflow:hidden;border-bottom:1px solid var(--line)}
+.proj .pic img{width:100%;height:100%;object-fit:cover;object-position:top center;transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+.proj:hover .pic img{transform:scale(1.04)}
+.proj .pc{padding:14px 16px 16px;display:flex;flex-direction:column;gap:8px;align-items:flex-start}
+.proj .pc b{font-size:.98rem}
+.proj .pc span{font-size:.7rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--brass-text);background:var(--brass-wash);padding:4px 10px;border-radius:99px}
+.more{margin-top:20px;font-size:.95rem}
+.more a{font-weight:700;text-underline-offset:4px;text-decoration-color:var(--brass);text-decoration-thickness:2px}
+
+/* ---------- About ---------- */
+.about{display:grid;gap:28px}
+.portrait{position:relative;border-radius:22px;overflow:hidden;aspect-ratio:1/1;max-width:420px;box-shadow:0 30px 60px -32px rgba(12,12,16,.5);background:var(--bg-alt)}
+.portrait img{width:100%;height:100%;object-fit:cover}
+.about h2{max-width:20ch}
+.about p.t{color:var(--ink-2);margin-top:14px;max-width:56ch}
+.about p.t strong{color:var(--ink)}
+.quote{margin-top:22px;border-left:3px solid var(--brass);background:var(--card);border-radius:0 14px 14px 0;padding:16px 18px;border:1px solid var(--line);border-left:3px solid var(--brass);max-width:56ch}
+.quote q{font-family:var(--display);font-weight:700;font-style:normal;font-size:1.05rem;line-height:1.5;letter-spacing:-.015em;quotes:"\201C" "\201D"}
+.quote cite{display:block;margin-top:10px;font-style:normal;font-size:.8rem;color:var(--muted)}
+.quote cite b{color:var(--ink)}
+
+/* ---------- FAQ ---------- */
+.faq{margin-top:26px;display:grid;gap:10px;max-width:820px}
+details{background:var(--card);border:1px solid var(--line);border-radius:14px;transition:border-color .2s,box-shadow .2s}
+details[open]{border-color:var(--brass);box-shadow:0 14px 30px -22px rgba(12,12,16,.35)}
+summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px;align-items:center;padding:17px 18px;font-weight:700;font-size:1rem}
+summary::-webkit-details-marker{display:none}
+summary .pm{flex:none;width:26px;height:26px;border-radius:50%;background:var(--bg-alt);position:relative;transition:background .2s}
+summary .pm::before,summary .pm::after{content:"";position:absolute;left:50%;top:50%;width:11px;height:2px;background:var(--ink);transform:translate(-50%,-50%);transition:transform .2s}
+summary .pm::after{transform:translate(-50%,-50%) rotate(90deg)}
+details[open] summary .pm{background:var(--brass)}
+details[open] summary .pm::after{transform:translate(-50%,-50%) rotate(0)}
+details p{padding:0 18px 18px;color:var(--ink-2);font-size:.98rem;max-width:66ch}
+
+/* ---------- Final CTA ---------- */
+.final{padding:56px 0 64px}
+.fcard{position:relative;overflow:hidden;background:#0C0C10;color:var(--bone);border-radius:28px;padding:42px 22px;text-align:center}
+.fcard::before{content:"";position:absolute;inset:0;background:radial-gradient(70% 80% at 80% 0%,rgba(200,155,92,.28),transparent 65%),radial-gradient(50% 50% at 10% 100%,rgba(200,155,92,.10),transparent 65%)}
+.fcard>*{position:relative}
+.fcard h2{font-size:clamp(2.2rem,9vw,3.8rem);max-width:14ch;margin:0 auto;color:var(--bone)}
+.fcard h2 em{color:var(--brass-bright);font-style:normal}
+.fcard p{color:var(--dim);margin:14px auto 0;max-width:44ch}
+.fcard .btns{display:grid;gap:12px;margin-top:26px;max-width:380px;margin-inline:auto}
+.fcard .btn-ghost{color:var(--bone);border-color:rgba(243,239,232,.22)}
+.fcard .btn-ghost:hover{background:transparent;border-color:var(--brass-bright);color:var(--brass-bright)}
+.fcard small{display:block;margin-top:14px;color:#8A8693;font-size:.8rem}
+
+/* ---------- Footer ---------- */
+footer{border-top:1px solid var(--line);padding:26px 0 30px;font-size:.85rem;color:var(--muted)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:10px 22px;justify-content:space-between;align-items:center}
+footer nav{display:flex;gap:18px}
+footer a{text-decoration:none;font-weight:600;color:var(--ink-2)}
+footer a:hover{color:var(--brass-text)}
+
+/* ---------- Sticky mobile CTA ---------- */
+.sticky{position:fixed;left:0;right:0;bottom:0;z-index:50;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.95);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-top:1px solid var(--line-2);box-shadow:0 -12px 30px -14px rgba(12,12,16,.25);transition:transform .3s ease}
+.sticky.hide{transform:translateY(110%)}
+.sticky .btn{width:100%;padding:15px 18px}
+.sticky small{display:block;text-align:center;font-size:.72rem;color:var(--muted);margin-top:6px;font-weight:600}
+
+/* ---------- Reveal ---------- */
+.rv{opacity:0;transform:translateY(14px);transition:opacity .6s ease,transform .6s ease}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}html{scroll-behavior:auto}}
+
+/* ---------- Tablet / desktop ---------- */
+@media (min-width:700px){
+  .wrap{padding:0 32px}
+  .sec{padding:88px 0}
+  .work{grid-template-columns:repeat(2,1fr)}
+  .fcard{padding:68px 40px}
+  .fcard .btns{grid-template-columns:1fr 1fr;max-width:620px}
+  #audit-form{padding:28px 24px 20px}
+  .note{display:block}
+  .num,.pinlist{display:none}
+  .hero-cta .btn{width:auto}
+}
+@media (min-width:1000px){
+  body{padding-bottom:0}
+  .sticky{display:none}
+  .top .wrap{height:70px}
+  .top .btn{display:inline-flex}
+  .hero{padding:26px 0 96px}
+  .hero h1{max-width:24ch;font-size:clamp(2.15rem,4.1vw,3.9rem)}
+  .field input,.field textarea{padding:10px 14px}
+  .field{margin-bottom:8px}
+  .field textarea{min-height:48px}
+  .sub-block .sub{font-size:1rem}
+  .row2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  #audit-form .fsub{display:none}
+  #audit-form h2{margin-bottom:12px}
+  .meta.m{display:none}
+  .meta.d{display:flex}
+  .cap{margin-top:50px}
+  .hero-grid{grid-template-columns:1.18fr .82fr;column-gap:56px;row-gap:14px;grid-template-areas:"fig sub" "fig form";margin-top:22px;align-items:start}
+  .hero-cta{display:none}
+  .sheet{padding-bottom:6px}
+  .checks-wrap{grid-template-columns:.8fr 1.2fr;gap:64px;align-items:start}
+  .checks-wrap .head{position:sticky;top:96px}
+  .free-grid{grid-template-columns:1.05fr .95fr;gap:64px;align-items:center}
+  .work{grid-template-columns:repeat(4,1fr);gap:16px}
+  .about{grid-template-columns:.8fr 1.2fr;gap:72px;align-items:center}
+  .about .portrait{max-width:none}
+  .bubble{width:88px;height:88px;left:-14px;right:auto;bottom:-34px}
+  .rec{left:70px;right:auto;bottom:-22px}
+}
+</style>
+</head>
+<body>
+
+<!-- Inline SVG icon set (custom, duotone: ink line + brass fill). Used via <use href="#i-..."> -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <!-- Headline / hero: browser window with headline lines and a button -->
+    <symbol id="i-hero" viewBox="0 0 48 48" fill="none" stroke="#0C0C10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="5" y="8" width="38" height="32" rx="5" fill="#fff"/>
+      <path d="M5 16h38"/>
+      <circle cx="10" cy="12" r=".9" fill="#0C0C10" stroke="none"/><circle cx="14" cy="12" r=".9" fill="#0C0C10" stroke="none"/>
+      <path d="M11 23h18M11 28h12"/>
+      <rect x="11" y="32" width="14" height="4.5" rx="2.25" fill="#C89B5C"/>
+      <rect x="31" y="22" width="7" height="14" rx="2" fill="#F1DDB9"/>
+    </symbol>
+    <!-- Clarity / look: magnifier over text lines -->
+    <symbol id="i-clarity" viewBox="0 0 48 48" fill="none" stroke="#0C0C10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M7 12h20M7 20h10M7 28h8M7 36h14" stroke-opacity=".5"/>
+      <circle cx="28" cy="25" r="11" fill="#F1DDB9"/>
+      <path d="M36 33l8 8" stroke-width="3.2"/>
+      <path d="M23 25h10M23 29h6"/>
+      <path d="M23 21h8" stroke="#C89B5C" stroke-width="3"/>
+    </symbol>
+    <!-- First button: button + cursor -->
+    <symbol id="i-cta" viewBox="0 0 48 48" fill="none" stroke="#0C0C10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="4" y="11" width="32" height="15" rx="7.5" fill="#F1DDB9"/>
+      <path d="M12 18.5h14M22 14.8l4 3.7-4 3.7"/>
+      <path d="M29 24l-.2 17 4.6-4.2 3.6 7.2 3.3-1.6-3.5-7 6.4-.4z" fill="#C89B5C"/>
+    </symbol>
+    <!-- Proof: shield with check -->
+    <symbol id="i-trust" viewBox="0 0 48 48" fill="none" stroke="#0C0C10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M24 5l15 5.5V23c0 9.5-6.5 16.5-15 20C15.5 39.5 9 32.5 9 23V10.5z" fill="#F1DDB9"/>
+      <path d="M17 24l5 5 9.5-10.5" stroke-width="2.6"/>
+      <path d="M40 4v6M37 7h6" stroke="#C89B5C" stroke-width="2.4"/>
+    </symbol>
+    <!-- Wiring: funnel feeding a chart -->
+    <symbol id="i-track" viewBox="0 0 48 48" fill="none" stroke="#0C0C10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M5 8h30L24 22v13l-6 3.5V22z" fill="#F1DDB9"/>
+      <path d="M12 14h16" stroke="#C89B5C" stroke-width="3"/>
+      <path d="M31 40V30M37 40V24M43 40V18" stroke-width="3"/>
+      <circle cx="31" cy="26" r="1.6" fill="#C89B5C"/><circle cx="37" cy="20" r="1.6" fill="#C89B5C"/><circle cx="43" cy="14" r="1.6" fill="#C89B5C"/>
+    </symbol>
+    <symbol id="i-check" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="10" fill="currentColor" opacity=".16"/><path d="M7.5 12.5l3 3 6-6.5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24" fill="none"><path d="M4 12h15M13 6l6 6-6 6" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-lock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="9" rx="2.5" fill="currentColor" fill-opacity=".16"/><path d="M8 11V8a4 4 0 018 0v3"/></symbol>
+  </defs>
+</svg>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Hema Sri, Designer"><b>Hema Sri</b><span>Designer</span></a>
+    <a class="btn btn-primary js-cta" href="#audit-form">Get my free audit <svg class="ico arr" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- ================= HERO ================= -->
+<section class="hero" aria-labelledby="h1">
+  <div class="wrap">
+    <span class="eyebrow">Free 2-minute video audit</span>
+    <h1 id="h1">Your landing page came out of <span class="hl">the same prompt</span> as everyone else's.</h1>
+
+    <div class="hero-grid">
+      <div class="sub-block">
+        <p class="sub">Pages built from the same AI prompts end up looking alike, so visitors scroll past in seconds. Send me yours and I'll record a 2-minute video going through it, like I would for a paid client.</p>
+        <p class="free">It's free, and it still gets my full attention.</p>
+        <div class="hero-cta"><a class="btn btn-primary js-cta" href="#audit-form">Get my free audit <svg class="ico arr" aria-hidden="true"><use href="#i-arrow"/></svg></a></div>
+        <p class="meta m"><b>200<i>+</i></b><span>funnels and websites built since 2021</span></p>
+      </div>
+
+      <!-- Annotated sample: how I mark up a page. Real screenshot from Hema's portfolio. -->
+      <figure class="sheet">
+        <div class="paper">
+          <div class="shot">
+            <img src="https://hemasri-webdesigner.github.io/portfolio/uploads/Funnel%20Hub.jpg" alt="Hero section of a coach website from my portfolio, marked up with notes about the headline, the first button and the proof" width="1906" height="1612" fetchpriority="high" decoding="async">
+            <svg class="marks" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
+              <!-- headline circle -->
+              <path d="M7.5 22.5C18 18.6 46 19 55.5 24.5C60.6 33 58 43.6 40 44.6C23 45.6 7 42.4 6.2 33C5.6 27 9 23.4 15 21.2"/>
+              <!-- button circle -->
+              <path d="M15.5 56.2C30 54 47 55 52 60.6C53.4 66.8 40 68.6 28 67.6C16 66.6 12.6 63 15.6 58C18 55.4 26 54.6 34 55"/>
+              <path class="ar" d="M33 76.5C31 73.5 31.6 71 32.6 69.2"/><path class="ar" d="M30.4 71L32.8 68.6L34.8 71.4"/>
+              <!-- proof circle -->
+              <path d="M12.5 90.5C38 88.6 70 89.2 84 90.6C87 94 84.4 98 70 98.4C44 99 20 98.6 12.6 96.4C9.4 94.6 10 91.8 14 90.2"/>
+              <path class="ar" d="M69 85.5C71 87.4 71 88.6 70 89.6"/><path class="ar" d="M67.8 88.4L70 89.8L71.4 87.4"/>
+            </svg>
+            <span class="num" style="left:6%;top:21%">1</span>
+            <span class="num" style="left:13%;top:55%">2</span>
+            <span class="num" style="left:11%;top:90%">3</span>
+
+            <span class="note" style="left:4%;top:4.2%;--rot:-2.5deg;--w:46%">Who is this for? I get five seconds to find out.</span>
+            <span class="note" style="left:8%;top:70.5%;--rot:1.6deg;--w:50%">Is this button on screen on a phone, no scrolling?</span>
+            <span class="note" style="left:60%;top:74%;--rot:-1.8deg;--w:38%">Proof is down here. Why isn't it next to the button?</span>
+          </div>
+          <div class="bubble" aria-hidden="true"><img src="data:image/jpeg;base64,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" alt="" width="176" height="176"></div>
+        <span class="rec" aria-hidden="true"><i></i>Recording</span>
+        </div>
+        <ol class="pinlist" aria-label="Notes on the sample page">
+          <li data-n="1">Who is this for? I get five seconds to find out.</li>
+          <li data-n="2">Is this button on screen on a phone, no scrolling?</li>
+          <li data-n="3">Proof is down here. Why isn't it next to the button?</li>
+        </ol>
+        <figcaption class="cap">This is how I mark up a page. The sample is one of my own portfolio builds. Yours gets the same treatment, on video.</figcaption>
+        <p class="meta d"><b>200<i>+</i></b><span>funnels and websites built since 2021</span></p>
+      </figure>
+
+      <!-- ============================================================
+           AUDIT FORM CONTAINER  (id="audit-form")
+           To use a GoHighLevel form instead: replace the <form id="audit-form-el">...</form>
+           block below with the GHL embed (iframe or <script> snippet) and keep this
+           wrapper (id="audit-form") and the .fhead block so the page's CTAs keep
+           scrolling here. The .thanks block can be deleted if GHL shows its own
+           thank-you message or redirect.
+           Field names used: full_name, email, website, biggest_problem
+           ============================================================ -->
+      <div id="audit-form" role="region" aria-label="Free video audit request form">
+        <span class="tag">Free video audit</span>
+        <div class="fhead">
+          <h2>Send me your page</h2>
+          <p class="fsub">I'll open it cold, like a visitor would, then record what I see.</p>
+        </div>
+
+        <form id="audit-form-el" novalidate>
+          <div class="row2">
+          <div class="field">
+            <label for="full_name">Your name</label>
+            <input id="full_name" name="full_name" type="text" autocomplete="name" placeholder="First and last name" required>
+            <div class="err">I need a name to put on the video.</div>
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" autocomplete="email" inputmode="email" placeholder="you@email.com" required>
+            <div class="err">That email doesn't look right. The video goes there.</div>
+          </div>
+          </div>
+          <div class="field">
+            <label for="website">Page or website URL</label>
+            <input id="website" name="website" type="text" inputmode="url" autocomplete="url" autocapitalize="off" spellcheck="false" placeholder="yourbusiness.com/your-page" required>
+            <div class="err">Paste the link to the page you want me to look at.</div>
+          </div>
+          <div class="field">
+            <label for="biggest_problem">What's your biggest problem with your page? <span class="opt">(optional)</span></label>
+            <textarea id="biggest_problem" name="biggest_problem" placeholder="e.g. People click my ad, then leave"></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-block" id="submit-btn">Get my free audit <svg class="ico arr" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+          <p class="micro"><svg class="ico" aria-hidden="true"><use href="#i-lock"/></svg><span>Free, no card. The Loom goes to the email above.</span></p>
+        </form>
+
+        <div class="thanks" id="thanks" role="status" aria-live="polite" tabindex="-1">
+          <div class="ring"><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg></div>
+          <h3>Got it, <span id="thanks-name">friend</span>.</h3>
+          <p>I'll go through <strong id="thanks-site">your page</strong> and send the Loom to <strong id="thanks-email">your email</strong>.</p>
+          <p>Want to talk it through live as well?</p>
+          <a class="btn btn-ghost" href="https://hemasri-webdesigner.github.io/portfolio/call-booking.html" target="_blank" rel="noopener">Book a call</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= WHAT I CHECK ================= -->
+<section class="sec" id="audit" aria-labelledby="h-check">
+  <div class="wrap checks-wrap">
+    <div class="head rv">
+      <span class="eyebrow">What I check</span>
+      <h2 id="h-check">What I look at in those 2 minutes</h2>
+      <p class="lead">There's no generic scorecard. I open your page like a stranger who just clicked your ad, and I tell you what I see.</p>
+      <p class="after">At the end, I tell you what I'd fix first, and why.</p>
+    </div>
+    <div class="items">
+      <div class="item rv"><div class="ic"><svg aria-hidden="true"><use href="#i-hero"/></svg></div><div><h3>The headline</h3><p>Does it say who the page is for, and what they get, in about five seconds? I read it cold.</p></div></div>
+      <div class="item rv"><div class="ic"><svg aria-hidden="true"><use href="#i-cta"/></svg></div><div><h3>The first button</h3><p>Can I see it on a phone without scrolling? Does the label tell me what happens when I tap it?</p></div></div>
+      <div class="item rv"><div class="ic"><svg aria-hidden="true"><use href="#i-trust"/></svg></div><div><h3>The proof</h3><p>Does proof sit next to the ask, or three scrolls away? I look at what's there and what's missing.</p></div></div>
+      <div class="item rv"><div class="ic"><svg aria-hidden="true"><use href="#i-clarity"/></svg></div><div><h3>The look</h3><p>Does it look like you, or like every page made from the same prompt? Stock photos, default gradients and filler headings give it away.</p></div></div>
+      <div class="item rv"><div class="ic"><svg aria-hidden="true"><use href="#i-track"/></svg></div><div><h3>The wiring</h3><p>Does the form submit? Does the booking link open? Does tracking fire and the follow-up email go out? I test it instead of assuming.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= WHY FREE ================= -->
+<section class="sec alt" aria-labelledby="h-free">
+  <div class="wrap free-grid">
+    <div class="rv">
+      <span class="eyebrow">Why it's free</span>
+      <h2 id="h-free">It's free. It's still a real teardown.</h2>
+      <p class="big">I'd rather show you how I work than tell you. So the free audit gets the same care as a paid one. I look closely and say plainly what's weak. I also say what's working.</p>
+      <p class="big">The video is me looking at your page. It's not a generated report.</p>
+      <p class="big">If you want help afterwards, you can book a call. If you don't, you still keep the video.</p>
+    </div>
+    <div class="two">
+      <div class="col rv"><h3>I will</h3><ul>
+        <li>Open your page on a phone and on a laptop.</li>
+        <li>Say what's hurting it, in plain words, even if you like that part.</li>
+        <li>Tell you what I'd fix first.</li></ul></div>
+      <div class="col no rv"><h3>I won't</h3><ul>
+        <li>Pitch you inside the video.</li>
+        <li>Read you a canned checklist.</li>
+        <li>Pretend 2 minutes is enough to rebuild your page.</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= PORTFOLIO ================= -->
+<section class="sec" id="work" aria-labelledby="h-work">
+  <div class="wrap">
+    <span class="eyebrow">My work</span>
+    <h2 id="h-work">A few pages I've built</h2>
+    <p class="lead">Real pages from my portfolio. This is the standard your audit gets measured against.</p>
+    <div class="work">
+      <article class="proj rv"><div class="pic"><img src="https://hemasri-webdesigner.github.io/portfolio/uploads/Frame%2056%20(3).png" alt="Lead magnet opt-in page for a free protein snacks guide" loading="lazy" decoding="async" width="1920" height="1038"></div><div class="pc"><b>Lead magnet page</b><span>Opt-in</span></div></article>
+      <article class="proj rv"><div class="pic"><img src="https://hemasri-webdesigner.github.io/portfolio/uploads/Book%20funnel.png" alt="Book funnel landing page with opt-in form" loading="lazy" decoding="async" width="1920" height="1630"></div><div class="pc"><b>Book funnel</b><span>Funnel</span></div></article>
+      <article class="proj rv"><div class="pic"><img src="https://hemasri-webdesigner.github.io/portfolio/uploads/Funnel%20Hub.jpg" alt="Personal brand website for a coach" loading="lazy" decoding="async" width="1906" height="1612"></div><div class="pc"><b>Coach website</b><span>Website</span></div></article>
+      <article class="proj rv"><div class="pic"><img src="https://hemasri-webdesigner.github.io/portfolio/uploads/Group%201707479320%20(1).png" alt="Course landing page for a copywriting program" loading="lazy" decoding="async" width="1000" height="750"></div><div class="pc"><b>Course landing page</b><span>Landing page</span></div></article>
+    </div>
+    <p class="more">The rest is in my <a href="https://hemasri-webdesigner.github.io/portfolio/" target="_blank" rel="noopener">full portfolio</a>.</p>
+  </div>
+</section>
+
+<!-- ================= ABOUT ================= -->
+<section class="sec alt" id="about" aria-labelledby="h-about">
+  <div class="wrap about">
+    <div class="portrait rv"><img src="https://hemasri-webdesigner.github.io/portfolio/uploads/hema-portrait.png" alt="Portrait of Hema Sri" loading="lazy" decoding="async" width="1254" height="1254"></div>
+    <div class="rv">
+      <span class="eyebrow">About me</span>
+      <h2 id="h-about">Hi, I'm Hema. I build these pages, so I'm picky about them.</h2>
+      <p class="t">I'm a funnel designer and web developer based in India. I've built <strong>200+ funnels and websites since 2021</strong>, mostly in GoHighLevel, ClickFunnels and WordPress.</p>
+      <p class="t">Everyone has the same AI tools now. What's left is taste and care: the words, the spacing, the first screen, whether a stranger trusts you. I'm fussy about all of it, and that's the standard your free audit gets.</p>
+      <div class="quote">
+        <q>I have been impressed with the way Ms. Hema carries out her duties with passion and enthusiasm. A quick learner who performs tasks to perfection. I recommend her without reservation.</q>
+        <cite><b>Saurabh Bhatnagar</b>, Misfits Change Makers Pvt. Ltd. (from a signed recommendation letter)</cite>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FAQ ================= -->
+<section class="sec" id="faq" aria-labelledby="h-faq">
+  <div class="wrap">
+    <span class="eyebrow">Questions</span>
+    <h2 id="h-faq">Before you send it</h2>
+    <div class="faq">
+      <details><summary>Is it really free? <span class="pm"></span></summary><p>Yes. No card, no catch. The video is yours either way.</p></details>
+      <details><summary>Who is this for? <span class="pm"></span></summary><p>Coaches and founders with a landing page or website that gets visits but not enough sign-ups or bookings. It doesn't matter whether you run ads.</p></details>
+      <details><summary>What do I send you? <span class="pm"></span></summary><p>Your name, your email and the link to the page. One line on what bugs you about it helps, because I'll aim the video there.</p></details>
+      <details><summary>How do I get the video? <span class="pm"></span></summary><p>By email, as a Loom link. Check the address before you hit send.</p></details>
+      <details><summary>Do you only work in GoHighLevel? <span class="pm"></span></summary><p>No. GoHighLevel is one of my main tools, and I also work in ClickFunnels, WordPress and others. I can look at a page built in any of them.</p></details>
+      <details><summary>Will I get a sales pitch? <span class="pm"></span></summary><p>Not in the video. Afterwards there's a link to book a call if you want one.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FINAL CTA ================= -->
+<section class="final" aria-labelledby="h-final">
+  <div class="wrap">
+    <div class="fcard">
+      <h2 id="h-final">Send me <em>the link.</em></h2>
+      <p>I'll open it on my phone first.</p>
+      <div class="btns">
+        <a class="btn btn-primary js-cta" href="#audit-form">Get my free audit <svg class="ico arr" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        <a class="btn btn-ghost" href="https://hemasri-webdesigner.github.io/portfolio/call-booking.html" target="_blank" rel="noopener">Rather talk first? Book a call</a>
+      </div>
+      <small>Free. No card.</small>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>&copy; <span id="yr">2026</span> Hema Sri &middot; FunnelsDesign</span>
+    <nav aria-label="Links">
+      <a href="https://hemasri-webdesigner.github.io/portfolio/" target="_blank" rel="noopener">Portfolio</a>
+      <a href="https://www.linkedin.com/in/thehemasri/" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="https://www.facebook.com/digitalhemasri" target="_blank" rel="noopener">Facebook</a>
+    </nav>
+  </div>
+</footer>
+
+<!-- Sticky mobile CTA (hidden on desktop, and while the form is on screen) -->
+<div class="sticky" id="sticky" role="complementary">
+  <a class="btn btn-primary js-cta" href="#audit-form">Get my free audit <svg class="ico arr" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+  <small>Free &middot; Recorded by me &middot; No card</small>
+</div>
+
+<script>
+(function(){
+  var $=function(s,c){return (c||document).querySelector(s)};
+  var box=$('#audit-form'), form=$('#audit-form-el'), sticky=$('#sticky');
+  document.getElementById('yr').textContent=new Date().getFullYear();
+
+  /* All primary CTAs scroll to the form and focus the first field */
+  document.querySelectorAll('.js-cta').forEach(function(a){
+    a.addEventListener('click',function(e){
+      e.preventDefault();
+      box.scrollIntoView({behavior:'smooth',block:'start'});
+      setTimeout(function(){var f=$('#full_name');if(f&&!box.classList.contains('done'))f.focus({preventScroll:true})},600);
+    });
+  });
+
+  /* Hide sticky bar while the form is visible */
+  if('IntersectionObserver' in window){
+    new IntersectionObserver(function(en){sticky.classList.toggle('hide',en[0].isIntersecting)},{threshold:.25}).observe(box);
+    var io=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{rootMargin:'0px 0px -6% 0px'});
+    document.querySelectorAll('.rv').forEach(function(el){io.observe(el)});
+  }else{document.querySelectorAll('.rv').forEach(function(el){el.classList.add('in')})}
+
+  /* Validation + inline thank-you (no network request is made) */
+  var urlRe=/^(https?:\/\/)?([a-z0-9-]+\.)+[a-z]{2,}(:\d+)?([\/?#]\S*)?$/i;
+  var mailRe=/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+  function setBad(id,bad){var f=document.getElementById(id).closest('.field');f.classList.toggle('bad',bad);return bad}
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var v={full_name:form.full_name.value.trim(),email:form.email.value.trim(),website:form.website.value.trim(),biggest_problem:form.biggest_problem.value.trim()};
+    var bad=[setBad('full_name',!v.full_name),setBad('email',!mailRe.test(v.email)),setBad('website',!urlRe.test(v.website))];
+    var first=['full_name','email','website'][bad.indexOf(true)];
+    if(first){document.getElementById(first).focus();return}
+    if(!/^https?:\/\//i.test(v.website)) v.website='https://'+v.website;
+    $('#thanks-name').textContent=v.full_name.split(' ')[0];
+    $('#thanks-email').textContent=v.email;
+    $('#thanks-site').textContent=v.website.replace(/^https?:\/\//,'').replace(/\/$/,'');
+    box.classList.add('done');
+    box.scrollIntoView({behavior:'smooth',block:'center'});
+    $('#thanks').focus({preventScroll:true});
+    /* TODO: when wired to GHL, post {v} to the GHL form or webhook here, or swap this block for the GHL embed. */
+  });
+  ['full_name','email','website'].forEach(function(id){document.getElementById(id).addEventListener('input',function(){this.closest('.field').classList.remove('bad')})});
+})();
+</script>
+</body>
+</html>
