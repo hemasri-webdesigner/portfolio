@@ -1,0 +1,765 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Recognize the Patterns | Living in Soul Alignment</title>
+<meta name="description" content="Recognize the Patterns — soul distortions, core wounds, subconscious programs, and the pattern formation cycle within Living in Soul Alignment.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&display=swap" rel="stylesheet">
+<style>
+:root {
+  --ivory: #fbf6ee;
+  --cream: #f4eadc;
+  --paper: #fffdf9;
+  --emerald: #1a3c36;
+  --emerald-deep: #102b27;
+  --ink: #1c3330;
+  --muted: #5a6460;
+  --gold: #b08a4a;
+  --gold-soft: #d7be8a;
+  --gold-pale: #ead7b3;
+  --line: rgba(176, 138, 74, 0.35);
+  --font-display: "Cormorant Garamond", Georgia, serif;
+  --font-body: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  background: var(--ivory);
+  color: var(--ink);
+  -webkit-font-smoothing: antialiased;
+}
+h1, h2, h3, h4, h5, p, ul, ol, li, figure, blockquote { margin: 0; padding: 0; }
+ul, ol { list-style: none; }
+img, svg { display: block; max-width: 100%; }
+button { font: inherit; color: inherit; background: none; border: 0; cursor: pointer; }
+a { color: inherit; text-decoration: none; }
+
+.chapter {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 48px 24px 72px;
+}
+
+/* ---------- masthead ---------- */
+.mast {
+  display: grid;
+  gap: 28px;
+  margin-bottom: 56px;
+}
+.eyebrow {
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  color: var(--gold);
+}
+.mast h2 {
+  margin-top: 10px;
+  font-family: var(--font-display);
+  font-size: clamp(2.6rem, 6vw, 4.6rem);
+  font-weight: 500;
+  line-height: 0.95;
+  letter-spacing: -0.02em;
+}
+.mast h2 em {
+  font-style: italic;
+  color: var(--gold);
+}
+.mast-lede {
+  display: grid;
+  gap: 14px;
+  max-width: 68ch;
+}
+.mast-lede p {
+  font-size: 1rem;
+  line-height: 1.75;
+  color: var(--muted);
+}
+.mast-photo {
+  position: relative;
+  overflow: hidden;
+  border-radius: 4px 48px 4px 48px;
+  min-height: 240px;
+}
+.mast-photo img {
+  width: 100%;
+  height: 280px;
+  object-fit: cover;
+}
+.mast-photo figcaption {
+  position: absolute;
+  left: 18px;
+  bottom: 16px;
+  padding: 6px 12px;
+  background: rgba(16, 43, 39, 0.78);
+  color: var(--gold-pale);
+  font-size: 0.68rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+@media (min-width: 920px) {
+  .mast {
+    grid-template-columns: 1.15fr 0.85fr;
+    align-items: end;
+    gap: 48px;
+  }
+  .mast-photo { grid-row: 1 / span 3; }
+  .mast-photo img { height: 100%; min-height: 420px; }
+}
+
+/* ---------- definition ---------- */
+.define {
+  margin-bottom: 64px;
+  padding: 8px 0 0;
+  border-top: 1px solid var(--line);
+}
+.define h3 {
+  margin: 28px 0 22px;
+  font-family: var(--font-display);
+  font-size: clamp(1.8rem, 3vw, 2.5rem);
+  font-weight: 500;
+}
+.define-grid {
+  display: grid;
+  gap: 18px;
+}
+.define-grid p {
+  font-size: 0.98rem;
+  line-height: 1.75;
+  color: var(--muted);
+}
+.define-grid p:last-child {
+  color: var(--emerald);
+  font-weight: 500;
+}
+@media (min-width: 860px) {
+  .define-grid { grid-template-columns: repeat(3, 1fr); gap: 28px; }
+}
+
+/* ---------- catalog ---------- */
+.catalog { margin-bottom: 72px; }
+.catalog-head { margin-bottom: 24px; max-width: 640px; }
+.catalog-head h3 {
+  font-family: var(--font-display);
+  font-size: clamp(1.9rem, 3.2vw, 2.6rem);
+  font-weight: 500;
+  margin-bottom: 10px;
+}
+.catalog-head p {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: 1.12rem;
+  line-height: 1.5;
+  color: var(--muted);
+}
+.catalog-shell {
+  display: grid;
+  gap: 16px;
+  border: 1px solid var(--line);
+  background: var(--paper);
+  border-radius: 8px;
+  overflow: hidden;
+}
+.catalog-index {
+  display: flex;
+  gap: 6px;
+  overflow-x: auto;
+  padding: 12px;
+  background: var(--emerald-deep);
+}
+.catalog-index button {
+  flex: 0 0 auto;
+  padding: 8px 12px;
+  border-radius: 999px;
+  color: var(--gold-pale);
+  font-size: 0.78rem;
+  letter-spacing: 0.04em;
+  white-space: nowrap;
+}
+.catalog-index button[aria-selected="true"] {
+  background: var(--gold);
+  color: var(--emerald-deep);
+  font-weight: 600;
+}
+.catalog-panel { display: none; padding: 28px 24px 32px; }
+.catalog-panel.is-on { display: block; }
+.catalog-kicker {
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 8px;
+}
+.catalog-panel h4 {
+  font-family: var(--font-display);
+  font-size: clamp(1.8rem, 3vw, 2.4rem);
+  font-weight: 500;
+  margin-bottom: 14px;
+}
+.catalog-panel p {
+  font-size: 1rem;
+  line-height: 1.75;
+  color: var(--muted);
+}
+.catalog-panel p + p { margin-top: 12px; }
+.catalog-examples {
+  margin-top: 20px;
+  padding-top: 16px;
+  border-top: 1px dashed var(--line);
+}
+.catalog-examples strong {
+  display: block;
+  margin-bottom: 10px;
+  font-size: 0.68rem;
+  letter-spacing: 0.16em;
+  color: var(--gold);
+}
+.catalog-examples li {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: 1.15rem;
+  line-height: 1.7;
+  color: var(--emerald);
+}
+.catalog-nav {
+  display: flex;
+  justify-content: space-between;
+  padding: 0 24px 20px;
+}
+.catalog-nav button {
+  font-size: 0.78rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--emerald);
+  font-weight: 600;
+}
+.catalog-nav button:disabled { opacity: 0.35; cursor: default; }
+
+@media (min-width: 860px) {
+  .catalog-shell {
+    grid-template-columns: 280px minmax(0, 1fr);
+    min-height: 420px;
+  }
+  .catalog-index {
+    flex-direction: column;
+    overflow: visible;
+    padding: 18px 12px;
+  }
+  .catalog-index button {
+    width: 100%;
+    text-align: left;
+    border-radius: 8px;
+    padding: 10px 12px;
+  }
+  .catalog-panel { padding: 36px 40px 20px; }
+}
+
+/* ---------- origin / cycle ---------- */
+.origin { margin-bottom: 72px; }
+.origin-top {
+  display: grid;
+  gap: 28px;
+  margin-bottom: 36px;
+}
+.origin-photo {
+  border-radius: 4px;
+  overflow: hidden;
+  align-self: start;
+}
+.origin-photo img {
+  width: 100%;
+  height: 280px;
+  object-fit: cover;
+}
+.origin-copy h3 {
+  font-family: var(--font-display);
+  font-size: clamp(1.9rem, 3vw, 2.5rem);
+  font-weight: 500;
+  margin-bottom: 12px;
+}
+.origin-copy p {
+  font-size: 1rem;
+  line-height: 1.75;
+  color: var(--muted);
+}
+.case {
+  margin-top: 22px;
+  padding: 22px 0 0;
+  border-top: 1px solid var(--line);
+}
+.case blockquote {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: 1.45rem;
+  color: var(--emerald);
+  margin-bottom: 12px;
+}
+.case p { margin-top: 10px; }
+@media (min-width: 860px) {
+  .origin-top { grid-template-columns: 320px 1fr; align-items: start; }
+  .origin-photo img { height: 360px; }
+}
+
+.spine {
+  display: grid;
+  gap: 12px;
+  grid-template-columns: 1fr;
+}
+.spine article {
+  display: grid;
+  grid-template-columns: 48px 1fr;
+  gap: 12px;
+  align-items: start;
+  padding: 14px 14px 16px;
+  background: var(--paper);
+  border-top: 2px solid var(--gold);
+}
+.spine article b {
+  font-family: var(--font-display);
+  font-size: 1.3rem;
+  font-weight: 500;
+  color: var(--gold);
+}
+.spine h4 {
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  font-weight: 500;
+}
+.spine p { color: var(--muted); font-size: 0.88rem; margin-top: 2px; }
+@media (min-width: 700px) {
+  .spine { grid-template-columns: repeat(3, 1fr); }
+}
+@media (min-width: 1040px) {
+  .spine { grid-template-columns: repeat(6, 1fr); }
+}
+.origin-note {
+  margin-top: 18px;
+  font-family: var(--font-display);
+  font-style: italic;
+  color: var(--muted);
+  line-height: 1.6;
+}
+
+/* ---------- closing bands ---------- */
+.close { display: grid; gap: 28px; }
+.band {
+  display: grid;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  overflow: hidden;
+}
+.band-media {
+  position: relative;
+  min-height: 220px;
+  background: var(--emerald-deep);
+}
+.band-media img {
+  width: 100%;
+  height: 100%;
+  min-height: 220px;
+  object-fit: cover;
+}
+.band-body { padding: 28px 24px 32px; }
+.band-title {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  margin-bottom: 16px;
+}
+.band-icon {
+  flex: 0 0 48px;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: var(--emerald-deep);
+  color: var(--gold-pale);
+  border: 1px solid var(--gold-soft);
+}
+.band-icon svg { width: 24px; height: 24px; }
+.band-kicker {
+  font-size: 0.66rem;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--gold);
+}
+.band-title h3 {
+  font-family: var(--font-display);
+  font-size: clamp(1.6rem, 2.4vw, 2.1rem);
+  font-weight: 500;
+  line-height: 1.15;
+}
+.band-lead {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: 1.18rem;
+  line-height: 1.5;
+  color: var(--emerald);
+  margin-bottom: 14px;
+}
+.band-body > p, .band-copy {
+  font-size: 0.96rem;
+  line-height: 1.75;
+  color: var(--muted);
+}
+.split-voices {
+  display: grid;
+  gap: 12px;
+  margin: 20px 0;
+}
+.voice {
+  padding: 16px 16px 18px;
+  border-radius: 8px;
+}
+.voice span {
+  display: block;
+  font-size: 0.64rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  margin-bottom: 6px;
+}
+.voice p {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: 1.15rem;
+  line-height: 1.35;
+}
+.voice--want { background: var(--emerald); color: var(--gold-pale); }
+.voice--want span { color: var(--gold-soft); }
+.voice--fear { background: var(--cream); color: var(--emerald); }
+.voice--fear span { color: var(--gold); }
+.band-note, .band-take {
+  font-size: 0.92rem;
+  line-height: 1.7;
+  color: var(--muted);
+}
+.band-take {
+  margin-top: 16px;
+  padding-top: 14px;
+  border-top: 1px solid var(--line);
+  color: var(--emerald);
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: 1.05rem;
+}
+.steps {
+  display: grid;
+  gap: 8px;
+  margin: 18px 0;
+  counter-reset: step;
+}
+.steps li {
+  display: grid;
+  grid-template-columns: 42px 1fr;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 12px;
+  background: var(--cream);
+}
+.steps li::before {
+  counter-increment: step;
+  content: counter(step, decimal-leading-zero);
+  font-family: var(--font-display);
+  color: var(--gold);
+  font-size: 1.15rem;
+}
+.seal {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  margin-top: 18px;
+  padding: 14px 0 0;
+  border-top: 1px solid var(--line);
+}
+.seal p {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: 1.12rem;
+  color: var(--emerald);
+}
+
+@media (min-width: 860px) {
+  .band { grid-template-columns: 0.9fr 1.1fr; min-height: 460px; }
+  .band--flip { grid-template-columns: 1.1fr 0.9fr; }
+  .band--flip .band-media { order: 2; }
+  .band-media, .band-media img { min-height: 100%; }
+  .band-body { padding: 40px 36px; }
+  .split-voices { grid-template-columns: 1fr 1fr; }
+}
+
+.foot {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 28px;
+}
+.foot a {
+  display: inline-flex;
+  gap: 8px;
+  align-items: center;
+  padding: 8px 14px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--emerald);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}
+</style>
+</head>
+<body>
+<main class="chapter" id="patterns" aria-labelledby="patterns-title">
+
+  <header class="mast">
+    <div>
+      <p class="eyebrow">Living in Soul Alignment</p>
+      <h2 id="patterns-title">Recognize the <em>Patterns</em></h2>
+    </div>
+    <div class="mast-lede">
+      <p>Our experiences shape us, but so does the meaning we give them. Over time, repeated beliefs, emotional responses, and behaviors can influence how we see ourselves, navigate relationships, and respond to life.</p>
+      <p>Within Living in Soul Alignment, these recurring patterns are explored through the concepts of soul distortions, core wounds, and subconscious programs. Understanding them begins with recognizing what keeps repeating and exploring what may be driving those patterns.</p>
+    </div>
+    <figure class="mast-photo">
+      <img src="https://vibe.filesafe.space/1797485279949952575/assets/fc33f633-5394-4d30-bdf3-0be03e8f1721.png" alt="Stacked river stones cairn and blooming lotus flower on reflective water">
+      <figcaption>Meaning · Pattern · Recognition</figcaption>
+    </figure>
+  </header>
+
+  <section class="define" aria-labelledby="distortions-title">
+    <h3 id="distortions-title">What Are Soul Distortions?</h3>
+    <div class="define-grid">
+      <p>Within the Living in Soul Alignment philosophy, a soul distortion is an unresolved pattern, belief, emotional imprint, or energetic influence that interferes with our ability to live in alignment with our authentic nature and soul purpose.</p>
+      <p>These patterns may develop through experiences and choices in the current lifetime or, within this spiritual framework, may be carried forward from previous incarnations.</p>
+      <p>Soul distortions are not considered permanent damage to the soul. They represent opportunities for greater awareness, healing, growth, and transformation.</p>
+    </div>
+  </section>
+
+  <section class="catalog" aria-labelledby="eight-title">
+    <div class="catalog-head">
+      <h3 id="eight-title">The Eight Types of Soul Distortions</h3>
+      <p>Within this framework, distortions are explored through eight categories. Some overlap, and a single pattern may involve several of them.</p>
+    </div>
+    <div class="catalog-shell">
+      <div class="catalog-index" role="tablist" aria-label="Eight types of soul distortions">
+        <button type="button" role="tab" id="tab-0" aria-controls="panel-0" aria-selected="true">01 Karmic</button>
+        <button type="button" role="tab" id="tab-1" aria-controls="panel-1" aria-selected="false">02 Mental</button>
+        <button type="button" role="tab" id="tab-2" aria-controls="panel-2" aria-selected="false">03 Emotional</button>
+        <button type="button" role="tab" id="tab-3" aria-controls="panel-3" aria-selected="false">04 Behavioral</button>
+        <button type="button" role="tab" id="tab-4" aria-controls="panel-4" aria-selected="false">05 Ancestral</button>
+        <button type="button" role="tab" id="tab-5" aria-controls="panel-5" aria-selected="false">06 Relational</button>
+        <button type="button" role="tab" id="tab-6" aria-controls="panel-6" aria-selected="false">07 Energetic</button>
+        <button type="button" role="tab" id="tab-7" aria-controls="panel-7" aria-selected="false">08 Environmental</button>
+      </div>
+
+      <div>
+        <article class="catalog-panel is-on" role="tabpanel" id="panel-0" aria-labelledby="tab-0">
+          <p class="catalog-kicker">Incarnational &amp; Karmic</p>
+          <h4>Karmic Distortions</h4>
+          <p>Patterns believed to originate from unresolved experiences or choices in previous incarnations.</p>
+          <p>Recurring themes may involve power, control, abandonment, guilt, betrayal, or forgiveness.</p>
+        </article>
+        <article class="catalog-panel" role="tabpanel" id="panel-1" aria-labelledby="tab-1" hidden>
+          <p class="catalog-kicker">Mental &amp; Cognitive</p>
+          <h4>Mental Distortions</h4>
+          <p>Limiting beliefs, rigid perceptions, negative self-talk, and repeated thought patterns that interfere with authentic expression.</p>
+          <div class="catalog-examples">
+            <strong>EXAMPLES INCLUDE</strong>
+            <ul>
+              <li>“I am not worthy.”</li>
+              <li>“I am not good enough.”</li>
+              <li>“I must be perfect to be loved.”</li>
+              <li>“I cannot trust anyone.”</li>
+            </ul>
+          </div>
+        </article>
+        <article class="catalog-panel" role="tabpanel" id="panel-2" aria-labelledby="tab-2" hidden>
+          <p class="catalog-kicker">Emotional Core</p>
+          <h4>Emotional Distortions</h4>
+          <p>Unresolved emotional experiences and recurring reactions that influence present-day behavior.</p>
+          <p>Examples include fear of rejection, resentment, shame, guilt, and difficulty receiving love.</p>
+        </article>
+        <article class="catalog-panel" role="tabpanel" id="panel-3" aria-labelledby="tab-3" hidden>
+          <p class="catalog-kicker">Protective Habit</p>
+          <h4>Behavioral Distortions</h4>
+          <p>Repeated protective behaviors that may no longer support personal growth, such as people-pleasing, avoidance, perfectionism, self-sabotage, and excessive control.</p>
+        </article>
+        <article class="catalog-panel" role="tabpanel" id="panel-4" aria-labelledby="tab-4" hidden>
+          <p class="catalog-kicker">Lineage &amp; Epigenetics</p>
+          <h4>Ancestral and Familial Distortions</h4>
+          <p>Patterns influenced by family beliefs, generational conditioning, inherited expectations, and learned relationship behaviors.</p>
+          <p>Within certain spiritual traditions, these may also be interpreted as energetic influences carried through family lineages. There is sufficient evidence that these energetic imprints are inherited through DNA.</p>
+        </article>
+        <article class="catalog-panel" role="tabpanel" id="panel-5" aria-labelledby="tab-5" hidden>
+          <p class="catalog-kicker">Attachment &amp; Bonds</p>
+          <h4>Relational Distortions</h4>
+          <p>Recurring patterns involving trust, attachment, intimacy, boundaries, dependency, and interpersonal conflict.</p>
+        </article>
+        <article class="catalog-panel" role="tabpanel" id="panel-6" aria-labelledby="tab-6" hidden>
+          <p class="catalog-kicker">Energetic System</p>
+          <h4>Energetic Distortions</h4>
+          <p>Perceived disruptions or imbalances within the subtle-energy system, as understood through energy-healing traditions.</p>
+          <p>These distortions begin with our thoughts. The Law of Attraction then invites various negative energetic influences with the “like” energy into the bio-field. These energies impact our life force, our ability to discern organically, our ability to manifest, and can eventually lead to illness manifested in the physical body.</p>
+        </article>
+        <article class="catalog-panel" role="tabpanel" id="panel-7" aria-labelledby="tab-7" hidden>
+          <p class="catalog-kicker">Environment &amp; Eco</p>
+          <h4>Environmental or Eco-Distortions</h4>
+          <p>Patterns associated with physical surroundings, social environments, relationships, and environmental stressors that may influence a person's sense of balance and well-being.</p>
+        </article>
+        <div class="catalog-nav">
+          <button type="button" id="cat-prev" disabled>Previous</button>
+          <button type="button" id="cat-next">Next</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="origin" aria-labelledby="develop-title">
+    <div class="origin-top">
+      <figure class="origin-photo">
+        <img src="https://vibe.filesafe.space/1797485279949952575/assets/24d5a806-93f8-4e0d-940c-695e42601f13.png" alt="Stacked balance stones with fresh green olive leaf sprig">
+      </figure>
+      <div class="origin-copy">
+        <p class="eyebrow">The origin of conditioning</p>
+        <h3 id="develop-title">How Do Patterns Develop?</h3>
+        <p>Our experiences influence us not only through what happens, but also through how we interpret and perceive those experiences.</p>
+        <div class="case">
+          <p class="eyebrow">The formation cycle in action</p>
+          <blockquote>“I am not worthy of love.”</blockquote>
+          <p>For example, a child who repeatedly experiences rejection may begin to believe, “I am not worthy of love.” Over time, this belief may influence their emotional responses, expectations, and relationships. They might withdraw from others, struggle to trust, or try to please everyone to avoid rejection.</p>
+          <p>Repeated responses can become increasingly automatic, reinforcing familiar ways of thinking and behaving.</p>
+        </div>
+      </div>
+    </div>
+
+    <p class="eyebrow">The pattern formation cycle</p>
+    <h3 style="font-family:var(--font-display);font-size:1.6rem;font-weight:500;margin:8px 0 18px;">From Initial Event to Automatic Habit</h3>
+    <div class="spine">
+      <article><b>01</b><div><h4>Experience</h4><p>Event or interaction occurs</p></div></article>
+      <article><b>02</b><div><h4>Interpretation</h4><p>Meaning assigned to event</p></div></article>
+      <article><b>03</b><div><h4>Belief</h4><p>Internalized premise</p></div></article>
+      <article><b>04</b><div><h4>Emotional Response</h4><p>Sensory &amp; feeling reaction</p></div></article>
+      <article><b>05</b><div><h4>Protective Behavior</h4><p>Coping habit or defense</p></div></article>
+      <article><b>06</b><div><h4>Repetition</h4><p>Automatic reinforcement</p></div></article>
+    </div>
+    <p class="origin-note">This cycle illustrates one way patterns may develop and persist. Not every difficult experience creates a lasting pattern; individual responses are influenced by many factors, including learning, repetition, emotional significance, and environment.</p>
+  </section>
+
+  <section class="close" aria-label="Subconscious programs and change">
+    <article class="band">
+      <div class="band-media">
+        <img src="https://vibe.filesafe.space/1797485279949952575/assets/db0d65c0-06ac-45e9-a3d5-57e791884b9f.png" alt="Golden neural pathways and conscious illumination through emerald mist">
+      </div>
+      <div class="band-body">
+        <div class="band-title">
+          <span class="band-icon" aria-hidden="true">
+            <svg viewBox="0 0 32 32" fill="none"><g stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M12 7.5a3.5 3.5 0 0 0-3.5 3.5c0 .6.2 1.2.5 1.7A4 4 0 0 0 6 16.5a4 4 0 0 0 2 3.5A3.5 3.5 0 0 0 11.5 23.5c1.2 0 2.2-.6 2.8-1.5"/><path d="M20 7.5a3.5 3.5 0 0 1 3.5 3.5c0 .6-.2 1.2-.5 1.7A4 4 0 0 1 26 16.5a4 4 0 0 1-2 3.5 3.5 3.5 0 0 1-3.5 3.5c-1.2 0-2.2-.6-2.8-1.5"/><path d="M16 7v16"/></g></svg>
+          </span>
+          <div>
+            <p class="band-kicker">Automatic programming</p>
+            <h3>What Are Subconscious Programs?</h3>
+          </div>
+        </div>
+        <p class="band-lead">Within Living in Soul Alignment, subconscious programs are recurring patterns of thinking, feeling, and responding that may operate outside our immediate conscious awareness.</p>
+        <p>Learned associations, repeated experiences, and conditioning can contribute to automatic responses. Some patterns help us navigate daily life, while others may reinforce fears, limiting beliefs, or behaviors that no longer serve us.</p>
+        <div class="split-voices">
+          <div class="voice voice--want">
+            <span>Conscious desire</span>
+            <p>“Consciously wanting a loving relationship”</p>
+          </div>
+          <div class="voice voice--fear">
+            <span>Subconscious program</span>
+            <p>“Unconsciously expecting to be abandoned”</p>
+          </div>
+        </div>
+        <p class="band-note">That expectation may influence how they respond to uncertainty, leading them to withdraw, seek excessive reassurance, or struggle with trust.</p>
+        <p class="band-take">Recognizing the pattern creates an opportunity to examine the beliefs behind it and consider different ways of responding.</p>
+      </div>
+    </article>
+
+    <article class="band band--flip">
+      <div class="band-media">
+        <img src="https://vibe.filesafe.space/1797485279949952575/assets/3cb01eb4-494c-4cd5-9308-e449a393f20d.png" alt="Golden morning sunlight illuminating olive branches representing conscious transformation">
+      </div>
+      <div class="band-body">
+        <div class="band-title">
+          <span class="band-icon" aria-hidden="true">
+            <svg viewBox="0 0 32 32" fill="none"><g stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M16 27.5v-11"/><path d="M16 16.5c0-5.5 4.5-9 10-9 0 5.5-3.5 10-10 10Z"/><path d="M16 20.5c0-4.5-3.5-7.5-8-7.5 0 4.5 3 7.5 8 7.5Z"/></g></svg>
+          </span>
+          <div>
+            <p class="band-kicker">Conscious transformation</p>
+            <h3>Can We Change These Patterns?</h3>
+          </div>
+        </div>
+        <p class="band-lead">Learned patterns can change through awareness, reflection, emotional processing, intentional behavior, and repeated practice.</p>
+        <p>Within Soul Recalibration, this process also incorporates spiritual practices focused on love, forgiveness, compassion, and alignment.</p>
+        <p class="eyebrow" style="margin-top:18px;">The five elements of shift</p>
+        <ol class="steps">
+          <li>Awareness</li>
+          <li>Reflection</li>
+          <li>Emotional Processing</li>
+          <li>Intentional Behavior</li>
+          <li>Repeated Practice</li>
+        </ol>
+        <p>The aim is not to erase the past or blame ourselves for our patterns. It is to understand how familiar responses may influence our present choices and begin developing responses that better reflect our values and intentions.</p>
+        <div class="seal">
+          <span class="band-icon" aria-hidden="true">
+            <svg viewBox="0 0 32 32" fill="none"><g stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="16" cy="16" r="4.5"/><circle cx="16" cy="16" r="9" stroke-dasharray="2.5 3"/><path d="M16 3v3M16 26v3M3 16h3M26 16h3"/></g></svg>
+          </span>
+          <p>Awareness is the starting point for change, not an instant solution.</p>
+        </div>
+      </div>
+    </article>
+  </section>
+
+  <div class="foot">
+    <a href="#explore"><span>All topics</span><span aria-hidden="true">↑</span></a>
+  </div>
+</main>
+
+<script>
+(function () {
+  var tabs = Array.prototype.slice.call(document.querySelectorAll('[role="tab"]'));
+  var panels = Array.prototype.slice.call(document.querySelectorAll('[role="tabpanel"]'));
+  var prev = document.getElementById("cat-prev");
+  var next = document.getElementById("cat-next");
+  var index = 0;
+
+  function show(i) {
+    index = Math.max(0, Math.min(tabs.length - 1, i));
+    tabs.forEach(function (tab, n) {
+      var on = n === index;
+      tab.setAttribute("aria-selected", on ? "true" : "false");
+    });
+    panels.forEach(function (panel, n) {
+      var on = n === index;
+      panel.classList.toggle("is-on", on);
+      panel.hidden = !on;
+    });
+    prev.disabled = index === 0;
+    next.disabled = index === tabs.length - 1;
+  }
+
+  tabs.forEach(function (tab, n) {
+    tab.addEventListener("click", function () { show(n); });
+  });
+  prev.addEventListener("click", function () { show(index - 1); });
+  next.addEventListener("click", function () { show(index + 1); });
+})();
+</script>
+</body>
+</html>
